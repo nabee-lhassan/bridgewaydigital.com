@@ -1,0 +1,26 @@
+#blogs-section footer {
+  margin-top: unset;
+  background-color: unset;
+  padding-top: unset;
+  padding-bottom: unset;
+  position: relative;
+}
+
+#blogs-section .btn-line img {
+  width: 20px;
+  animation: wobble 1s ease infinite;
+}
+
+.main-heading-section {
+  position: relative;
+}
+.main-heading-section .heading {
+  margin-top: 0px !important;
+}
+.main-heading-section img {
+  max-height: 400px;
+}
+
+table, tr, td, tbody {
+  border-width: 1px !important;
+}/*# sourceMappingURL=blogs.css.map */
